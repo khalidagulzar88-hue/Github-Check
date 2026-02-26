@@ -10,15 +10,15 @@ namespace GithubCheck
     {
         static void Main(string[] args)
         {
-            int num1, num2, sum;
+            int num1, number, sum;
 
             Console.Write("Enter first number: ");
             num1 = Convert.ToInt32(Console.ReadLine());
 
             Console.Write("Enter second number: ");
-            num2 = Convert.ToInt32(Console.ReadLine());
+            number = Convert.ToInt32(Console.ReadLine());
 
-            sum = num1 + num2;
+            sum = num1 + number;
 
             Console.WriteLine("Sum = " + sum);
 

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Surface\\Documents\\GithubCheck\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{302DB55E-453C-4550-BECE-C27445DD0023}|GithubCheck\\GithubCheck.csproj|c:\\users\\surface\\documents\\githubcheck\\githubcheck\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302DB55E-453C-4550-BECE-C27445DD0023}|GithubCheck\\GithubCheck.csproj|solutionrelative:githubcheck\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\GithubCheck\\GithubCheck\\Program.cs",
+              "RelativeDocumentMoniker": "GithubCheck\\Program.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\GithubCheck\\GithubCheck\\Program.cs",
+              "RelativeToolTip": "GithubCheck\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T21:52:58.324Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

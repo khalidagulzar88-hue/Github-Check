@@ -1,0 +1,7 @@
+C:\Users\Surface\Documents\GithubCheck\GithubCheck\bin\Debug\GithubCheck.exe.config
+C:\Users\Surface\Documents\GithubCheck\GithubCheck\bin\Debug\GithubCheck.exe
+C:\Users\Surface\Documents\GithubCheck\GithubCheck\bin\Debug\GithubCheck.pdb
+C:\Users\Surface\Documents\GithubCheck\GithubCheck\obj\Debug\GithubCheck.csproj.AssemblyReference.cache
+C:\Users\Surface\Documents\GithubCheck\GithubCheck\obj\Debug\GithubCheck.csproj.CoreCompileInputs.cache
+C:\Users\Surface\Documents\GithubCheck\GithubCheck\obj\Debug\GithubCheck.exe
+C:\Users\Surface\Documents\GithubCheck\GithubCheck\obj\Debug\GithubCheck.pdb
